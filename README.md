@@ -1,7 +1,7 @@
 
 
 
-![Uploading image.png…]()
+<img width="1223" height="1286" alt="image" src="https://github.com/user-attachments/assets/380cc2d9-67b6-4ba2-8057-f8d320c0f263" />
 
 
 
